@@ -1,0 +1,24 @@
+W3_87387_Anjali>use store_ratings;
+Database changed
+W3_87387_Anjali>show tables;
++-------------------------+
+| Tables_in_store_ratings |
++-------------------------+
+| ratings                 |
+| stores                  |
+| users                   |
++-------------------------+
+3 rows in set (0.02 sec)
+
+W3_87387_Anjali>select * from users;
++----+-------------+---------------------+--------------------------------------------------------------+----------------+-------+
+| id | name        | email               | password                                                     | address        | role  |
++----+-------------+---------------------+--------------------------------------------------------------+----------------+-------+
+|  1 | Admin User  | admin@example.com   | $2a$10$8wERgWYJ0iHddBNxtdnnROmMvWItM6NcxNPUFvEaObQlY35lhm/NW | Admin Address  | admin |
+|  2 | Store Owner | owner@example.com   | $2a$10$XwIYQthXvZ1rwT/7HqFiPOhnWdj2rXnntcf1ZYhj8L3phDCzqQZ2K | Owner Address  | owner |
+|  3 | Normal User | user@example.com    | $2a$10$XwIYQthXvZ1rwT/7HqFiPOhnWdj2rXnntcf1ZYhj8L3phDCzqQZ2K | User Address   | user  |
+|  4 | New User    | newuser@example.com | $2b$10$AbryYWx2eKz3Y5QqZtyeo.qtMR/mV9.RB792nYvR1d/taN79pv2JC | 123 Some Place | user  |
++----+-------------+---------------------+--------------------------------------------------------------+----------------+-------+
+4 rows in set (0.06 sec)
+
+W3_87387_Anjali>
